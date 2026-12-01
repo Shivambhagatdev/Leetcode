@@ -10,6 +10,7 @@ My LeetCode DSA Solutions
 | [0041-first-missing-positive](https://github.com/Shivambhagatdev/Leetcode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Shivambhagatdev/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Shivambhagatdev/Leetcode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Shivambhagatdev/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Shivambhagatdev/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shivambhagatdev/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/Shivambhagatdev/Leetcode/tree/master/0135-candy) |
@@ -257,6 +258,7 @@ My LeetCode DSA Solutions
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Shivambhagatdev/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Shivambhagatdev/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/Shivambhagatdev/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shivambhagatdev/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -380,6 +382,7 @@ My LeetCode DSA Solutions
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Shivambhagatdev/Leetcode/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/Shivambhagatdev/Leetcode/tree/master/0455-assign-cookies) |
 ## Combinatorics
 |  |

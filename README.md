@@ -62,6 +62,7 @@ My LeetCode DSA Solutions
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Shivambhagatdev/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shivambhagatdev/Leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Shivambhagatdev/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+| [4045-count-robot-groups](https://github.com/Shivambhagatdev/Leetcode/tree/master/4045-count-robot-groups) |
 ## Hash Table
 |  |
 | ------- |
@@ -94,6 +95,7 @@ My LeetCode DSA Solutions
 | [0739-daily-temperatures](https://github.com/Shivambhagatdev/Leetcode/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shivambhagatdev/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0853-car-fleet](https://github.com/Shivambhagatdev/Leetcode/tree/master/0853-car-fleet) |
+| [4045-count-robot-groups](https://github.com/Shivambhagatdev/Leetcode/tree/master/4045-count-robot-groups) |
 ## Design
 |  |
 | ------- |
@@ -108,6 +110,7 @@ My LeetCode DSA Solutions
 | [0739-daily-temperatures](https://github.com/Shivambhagatdev/Leetcode/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shivambhagatdev/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0853-car-fleet](https://github.com/Shivambhagatdev/Leetcode/tree/master/0853-car-fleet) |
+| [4045-count-robot-groups](https://github.com/Shivambhagatdev/Leetcode/tree/master/4045-count-robot-groups) |
 ## String
 |  |
 | ------- |
